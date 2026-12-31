@@ -1,0 +1,93 @@
+
+{
+  "scene_id": "scene_001",
+  "title": "The Forgotten Victorian Study",
+  "version": "1.0",
+
+  "format": {
+    "aspect_ratio": "16:9",
+    "resolution": [1920, 1080],
+    "frame_rate": 24
+  },
+
+  "art_direction": {
+    "style": "stylized dark fantasy illustration",
+    "visual_language": "hand-painted graphic novel",
+    "palette": [
+      "charcoal black",
+      "muted burgundy",
+      "aged gold",
+      "cold blue",
+      "dark brown"
+    ],
+    "lighting_style": "dramatic chiaroscuro",
+    "avoid": [
+      "photorealism",
+      "plastic surfaces",
+      "oversaturated colours"
+    ]
+  },
+
+  "environment": {
+    "location": "Victorian study room",
+    "time": "midnight",
+    "atmosphere": "abandoned and mysterious",
+    "dimensions": [8, 6, 4]
+  },
+
+  "assets": [
+    {
+      "name": "fireplace",
+      "type": "architectural",
+      "position": [0, 2.8, 0]
+    },
+    {
+      "name": "writing_desk",
+      "type": "furniture",
+      "position": [0, 0, 0]
+    },
+    {
+      "name": "wooden_chair",
+      "type": "furniture",
+      "position": [0, -1.5, 0]
+    },
+    {
+      "name": "large_window",
+      "type": "architecture",
+      "position": [3.5, 1, 1.5]
+    },
+    {
+      "name": "candle",
+      "type": "prop",
+      "position": [0, 0, 1]
+    }
+  ],
+
+  "camera": {
+    "type": "perspective",
+    "shot": "wide establishing shot",
+    "movement": "slow cinematic push-in",
+    "focus": "writing desk"
+  },
+
+  "lighting": {
+    "key": "warm candlelight",
+    "fill": "cold blue moonlight",
+    "shadows": "deep and dramatic",
+    "volumetric_fog": true
+  },
+
+  "animation": {
+    "duration_seconds": 10,
+    "elements": [
+      "subtle candle flicker",
+      "slow atmospheric fog movement",
+      "slow camera push-in"
+    ]
+  },
+
+  "render": {
+    "engine": "BLENDER_EEVEE_NEXT",
+    "output": "scene_001_preview"
+  }
+}
